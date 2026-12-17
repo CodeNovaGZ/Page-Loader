@@ -1,5 +1,5 @@
 ### Hexlet tests and linter status:
-[![Actions Status](https://github.com/CodeNovaGZ/fullstack-javascript-project-138/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/CodeNovaGZ/fullstack-javascript-project-138/actions)[![Node.js CI](https://github.com/CodeNovaGZ/fullstack-javascript-project-138/actions/workflows/node.js.yml/badge.svg)](https://github.com/CodeNovaGZ/fullstack-javascript-project-138/actions/workflows/node.js.yml)[![Maintainability](https://qlty.sh/gh/CodeNovaGZ/projects/fullstack-javascript-project-138/maintainability.svg)](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader)[![Code Coverage](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader/coverage.svg)](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader)
+[![Actions Status](https://github.com/CodeNovaGZ/Page-loader/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/CodeNovaGZ/Page-loader/actions)[![Node.js CI](https://github.com/CodeNovaGZ/Page-loader/actions/workflows/node.js.yml/badge.svg)](https://github.com/CodeNovaGZ/Page-loader/actions/workflows/node.js.yml)[![Maintainability](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader/maintainability.svg)](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader)[![Code Coverage](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader/coverage.svg)](https://qlty.sh/gh/CodeNovaGZ/projects/Page-loader)
 
 # page-loader
 
